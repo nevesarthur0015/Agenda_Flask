@@ -6,6 +6,10 @@ from routes.adicionar import adicionar_bp
 
 app = Flask(__name__)
 
+import os
+
+app.secret_key = os.environ.get('SECRET_KEY', 'default_secret_key')
+
 @app.route('/')
 def homepage():
     return render_template('homepage.html')
