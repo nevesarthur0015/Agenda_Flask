@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <h1>Adicionar Evento</h1>
+    <form class="form_adicionar" action="{{url_for('adicionar.evento_adicionado')}}" method="post">
+        
+        <div>
+            <label for="evento">Evento:</label>
+            <input type="text" name="evento" placeholder="Digite nome do evento" id="evento">
+        </div>
+
+        <div>
+            <label for="data">Data:</label>
+            <input type="date" placeholder="Selecione a data do evento" name="data" id="data">
+        </div>
+        
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <a href="{{url_for('agenda.exibir')}}">Voltar para a Agenda</a>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    
+    <h1>Agenda de {{nome}}</h1>
+    
+    <table border="3">
+        <tr>
+            <th>Evento</th>
+            <th>Data</th>
+        </tr>
+        {% for unidade in agenda %}
+        <tr>
+            <td>{{unidade['evento']}}</td>
+            <td>{{unidade['data']}}</td>
+        </tr>{% endfor %}
+    </table>
+
+    <a href="{{url_for('adicionar.adicionar_evento')}}">Adicionar Evento</a>
+
+    <a href="{{url_for('homepage')}}">Mudar de nome</a>
+</body>
+</html>

@@ -1,0 +1,94 @@
+body{
+    font-size:24px;
+    margin:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:center;
+    width:100%;
+    height:100vh;
+}
+section{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:center;
+}
+
+section form{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    height: 15vh;
+    justify-content: space-between;
+}
+
+section input{
+    width:100%;
+    height:50%;
+    border-radius:1rem;
+    text-align:center;
+    font-size:1.5rem
+}
+section form button{
+    width:50%;
+    height:30%;
+    font-size:1.5rem;
+    border-radius:1rem;
+}
+
+a{
+    background-color: aliceblue;
+    text-decoration:None;
+    color:inherit;
+    padding:1rem;
+    border-radius:1rem;
+    transition:1s;
+}
+a:hover{
+    background-color:black;
+    color:white;
+}
+
+.form_adicionar{
+    background-color:aliceblue;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:center;
+    height:50vh;
+    width:30%;
+    border-radius:1rem;
+}
+.form_adicionar div{
+    display:flex;
+    flex-direction:column;
+    width:50%;
+}
+.form_adicionar button{
+    width:30%;
+    padding:0.5rem;
+    font-size:1.5rem;
+}
+
+.form_adicionar div input{
+    padding:1rem;
+    border-radius:1rem;
+}
+
+
+@media (orientation: portrait){
+    .form_adicionar{
+        width:90%;
+    }
+    .form_adicionar button{
+        width:60%;
+    }
+    h1,h2,h3{
+        text-align:center;
+    }
+    section form{
+        width:90%;
+    }
+}

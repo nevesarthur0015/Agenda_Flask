@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <section>
+        <h2>Bem vindo ao aplicativo de agenda!!</h2>
+        <h3>Primeiro, precisamos saber qual o seu nome</h3>
+        <form action="{{url_for('agenda.exibir')}}" method="post">
+            <input type="text" name="nome" placeholder="Digite seu nome aqui">
+            <button type="submit">Enviar</button>
+    </form>
+    </section>
+    
+</body>
+</html>
